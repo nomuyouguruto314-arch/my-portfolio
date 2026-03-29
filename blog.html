@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ブログ | ポートフォリオ</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">ポートフォリオ</a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">自己紹介</a></li>
+        <li><a href="index.html#skills">スキル</a></li>
+        <li><a href="index.html#works">制作実績</a></li>
+        <li><a href="blog.html" class="nav-active">ブログ</a></li>
+        <li><a href="index.html#contact">連絡先</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ページヘッダー -->
+  <section class="page-header">
+    <div class="container">
+      <p class="hero-sub">BLOG</p>
+      <h1 class="page-header-title">ブログ</h1>
+      <p class="page-header-lead">技術・学び・日々の気づきを書いています。</p>
+    </div>
+  </section>
+
+  <!-- ブログ一覧 -->
+  <section class="section">
+    <div class="container">
+
+      <!-- カテゴリフィルター -->
+      <div class="blog-filters">
+        <button class="filter-btn active" data-filter="all">すべて</button>
+        <button class="filter-btn" data-filter="tech">技術</button>
+        <button class="filter-btn" data-filter="design">デザイン</button>
+        <button class="filter-btn" data-filter="other">その他</button>
+      </div>
+
+      <!-- 記事グリッド -->
+      <div class="blog-grid" id="blog-grid">
+
+        <article class="blog-card fade-up" data-category="tech">
+          <a href="blog-post.html">
+            <div class="blog-card-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+              <span class="blog-category">技術</span>
+            </div>
+            <div class="blog-card-body">
+              <p class="blog-date">2026年3月28日</p>
+              <h2 class="blog-card-title">React と Next.js の使い分け、自分なりの基準</h2>
+              <p class="blog-card-excerpt">プロジェクトの規模やSEO要件によってどちらを選ぶか。実際に両方使ってきた経験をまとめました。</p>
+              <div class="blog-card-footer">
+                <span class="blog-read-time">5 min read</span>
+                <span class="blog-arrow">→</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="blog-card fade-up" data-category="design">
+          <a href="blog-post.html">
+            <div class="blog-card-img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+              <span class="blog-category">デザイン</span>
+            </div>
+            <div class="blog-card-body">
+              <p class="blog-date">2026年3月15日</p>
+              <h2 class="blog-card-title">Figma で始めるコンポーネント設計</h2>
+              <p class="blog-card-excerpt">デザインシステムをゼロから構築する際に意識しているコンポーネント分割の考え方を紹介します。</p>
+              <div class="blog-card-footer">
+                <span class="blog-read-time">7 min read</span>
+                <span class="blog-arrow">→</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="blog-card fade-up" data-category="tech">
+          <a href="blog-post.html">
+            <div class="blog-card-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+              <span class="blog-category">技術</span>
+            </div>
+            <div class="blog-card-body">
+              <p class="blog-date">2026年3月1日</p>
+              <h2 class="blog-card-title">TypeScript の型パズルに強くなる練習法</h2>
+              <p class="blog-card-excerpt">Conditional Types や infer を使いこなすまでに役立った教材と練習方法をまとめました。</p>
+              <div class="blog-card-footer">
+                <span class="blog-read-time">6 min read</span>
+                <span class="blog-arrow">→</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="blog-card fade-up" data-category="other">
+          <a href="blog-post.html">
+            <div class="blog-card-img" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+              <span class="blog-category">その他</span>
+            </div>
+            <div class="blog-card-body">
+              <p class="blog-date">2026年2月18日</p>
+              <h2 class="blog-card-title">エンジニアとして 1 年働いて気づいたこと</h2>
+              <p class="blog-card-excerpt">コードを書く技術だけでなく、チームとのコミュニケーションや自己管理について学んだことを振り返ります。</p>
+              <div class="blog-card-footer">
+                <span class="blog-read-time">4 min read</span>
+                <span class="blog-arrow">→</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="blog-card fade-up" data-category="tech">
+          <a href="blog-post.html">
+            <div class="blog-card-img" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+              <span class="blog-category">技術</span>
+            </div>
+            <div class="blog-card-body">
+              <p class="blog-date">2026年2月5日</p>
+              <h2 class="blog-card-title">Docker で開発環境を統一する手順まとめ</h2>
+              <p class="blog-card-excerpt">チーム開発で「自分の環境だと動く」問題をなくすために整備した Docker Compose 構成を紹介します。</p>
+              <div class="blog-card-footer">
+                <span class="blog-read-time">8 min read</span>
+                <span class="blog-arrow">→</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="blog-card fade-up" data-category="design">
+          <a href="blog-post.html">
+            <div class="blog-card-img" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+              <span class="blog-category">デザイン</span>
+            </div>
+            <div class="blog-card-body">
+              <p class="blog-date">2026年1月22日</p>
+              <h2 class="blog-card-title">ダークモード UI を美しく仕上げる 5 つのコツ</h2>
+              <p class="blog-card-excerpt">ただ色を反転させるだけではない、コントラスト・シャドウ・カラーパレット選びのポイントを解説します。</p>
+              <div class="blog-card-footer">
+                <span class="blog-read-time">5 min read</span>
+                <span class="blog-arrow">→</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 田中悟. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // カテゴリフィルター
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.blog-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.style.display = match ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

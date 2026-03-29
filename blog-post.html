@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>記事タイトル | ブログ</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">ポートフォリオ</a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">自己紹介</a></li>
+        <li><a href="index.html#skills">スキル</a></li>
+        <li><a href="index.html#works">制作実績</a></li>
+        <li><a href="blog.html" class="nav-active">ブログ</a></li>
+        <li><a href="index.html#contact">連絡先</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 記事 -->
+  <main class="post-main">
+    <div class="post-container">
+
+      <!-- パンくず -->
+      <nav class="breadcrumb">
+        <a href="index.html">ホーム</a>
+        <span>/</span>
+        <a href="blog.html">ブログ</a>
+        <span>/</span>
+        <span>記事タイトル</span>
+      </nav>
+
+      <!-- ヘッダー -->
+      <header class="post-header">
+        <span class="post-category-tag">技術</span>
+        <h1 class="post-title">React と Next.js の使い分け、自分なりの基準</h1>
+        <div class="post-meta">
+          <span class="blog-date">2026年3月28日</span>
+          <span class="blog-read-time">5 min read</span>
+        </div>
+        <div class="post-cover" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+      </header>
+
+      <!-- 本文 -->
+      <article class="post-body">
+        <p>
+          React と Next.js、どちらを使うべきか迷ったことはありませんか？
+          両方のプロジェクトを経験してきた中で、自分なりの判断基準が固まってきたのでまとめます。
+        </p>
+
+        <h2>そもそも何が違うのか</h2>
+        <p>
+          React は UI ライブラリ、Next.js はその上に構築されたフレームワークです。
+          Next.js を使うことで、ルーティング・SSR・SSG・API Routes といった機能が最初から揃います。
+        </p>
+
+        <h2>React だけで十分なケース</h2>
+        <ul>
+          <li>SPA（シングルページアプリ）として完結する社内ツールや管理画面</li>
+          <li>SEO が不要なログイン後のダッシュボード</li>
+          <li>バックエンドが別途存在し、フロントは API を叩くだけの構成</li>
+        </ul>
+
+        <h2>Next.js を選ぶケース</h2>
+        <ul>
+          <li>ブログ・LP・EC サイトなど SEO が重要なページ</li>
+          <li>初期表示速度を最優先にしたいサービス</li>
+          <li>API Routes で軽量な BFF を作りたいとき</li>
+        </ul>
+
+        <h2>まとめ</h2>
+        <p>
+          「SEO が要るか」「初期表示が重要か」という 2 点を判断軸にすると迷いが減ります。
+          どちらでも対応できる場合は、チームの習熟度を優先するのが無難です。
+        </p>
+        <p>
+          今後は App Router の使い勝手についても書いていく予定なので、ぜひチェックしてみてください。
+        </p>
+      </article>
+
+      <!-- 前後記事ナビ -->
+      <nav class="post-nav">
+        <a href="blog.html" class="post-nav-btn">
+          <span class="post-nav-label">← 一覧に戻る</span>
+        </a>
+        <a href="blog-post.html" class="post-nav-btn post-nav-next">
+          <span class="post-nav-label">次の記事 →</span>
+          <span class="post-nav-title">TypeScript の型パズルに強くなる練習法</span>
+        </a>
+      </nav>
+
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 田中悟. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
